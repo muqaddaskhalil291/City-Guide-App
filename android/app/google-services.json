@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "330377484188",
+    "project_id": "citiguide-app-c2295",
+    "storage_bucket": "citiguide-app-c2295.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330377484188:android:c74674ab018c88d4bb5a59",
+        "android_client_info": {
+          "package_name": "com.example.citiguide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhakbRO7DJk8e8b02ujAQMJKj8DQwkllg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330377484188:android:7ebe9478c3bcd181bb5a59",
+        "android_client_info": {
+          "package_name": "com.example.city_guide_mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhakbRO7DJk8e8b02ujAQMJKj8DQwkllg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
